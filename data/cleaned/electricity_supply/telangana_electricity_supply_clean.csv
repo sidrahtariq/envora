@@ -1,0 +1,14 @@
+report_month,period_type,period_label,entity,energy_requirement_mu,energy_supplied_mu,energy_not_supplied_mu,energy_not_supplied_pct,source_pdf,entity_type
+2025-04,monthly,April 2025,Telangana,7354.0,7354.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-07,monthly,July 2025,Telangana,7563.0,7563.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Telangana,27254.0,27254.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-10,monthly,October 2025,Telangana,6582.0,6580.0,2.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Telangana,48320.0,48317.0,4.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2026-06,monthly,June 2026,Telangana,7001.0,6998.0,3.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Telangana,23034.0,23030.0,4.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-07,monthly,July 2026,Telangana,8187.0,8186.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Telangana,31222.0,31217.0,5.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-08,monthly,August 2026,Telangana,8924.0,8922.0,2.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Telangana,40145.0,40139.0,7.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-10,monthly,October 2026,Telangana,9708.0,9675.0,33.0,0.3,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Telangana,58693.0,58645.0,47.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility

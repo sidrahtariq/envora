@@ -1,0 +1,13 @@
+ENVORA RAW DATA CLEANING REPORT
+================================
+
+Scope: only the files available in this conversation were cleaned. Source files are not modified.
+
+- NASA POWER: 4350 source rows; 4350 cleaned unique daily rows; 0 invalid dates removed; 0 duplicate dates removed; -999 converted to missing; 23 missing measurement cells retained as blank.
+- CEA: preserved all 5 worksheets in cleaned XLSX; trimmed surrounding whitespace in text cells; exported Data worksheet as CSV (2728 non-empty records, 56 columns). Original workbook retained separately in ZIP as source reference.
+- SRTM: validated EPSG:4326, approx 30m, Hyderabad tile N17E078; no-data sentinel retained; rewrote with lossless DEFLATE compression; elevation units metres. {"crs": "EPSG:4326", "bounds": [77.99986111111112, 16.99986111111111, 79.0001388888889, 18.000138888888888], "resolution": [0.0002777777777777778, 0.0002777777777777778], "width": 3601, "height": 3601, "nodata": -32768.0, "valid_pixels": 12967201, "nodata_pixels": 0, "min_elevation_m": 268, "max_elevation_m": 716}
+- ESA WorldCover: validated v200 2021 10m; cropped source 3x3-degree tile to 78–79E, 17–18N to align with SRTM Hyderabad tile and reduce file size; retained class codes and nodata 0. {"crs": "EPSG:4326", "bounds": [78.0, 17.0, 79.0, 18.0], "resolution": [8.333333333333333e-05, 8.333333333333333e-05], "width": 12000, "height": 12000, "nodata_value": 0.0, "class_codes_present": [10, 20, 30, 40, 50, 60, 80], "pixel_counts_by_code": {"10": 11287860, "20": 8328322, "30": 31303085, "40": 78747516, "50": 10939189, "60": 1698292, "80": 1695736}}
+
+NOT INCLUDED: CGWB groundwater, water-bodies fraction, and electricity demand/supply raw datasets were not present among the files available for this cleaning batch. Bhuvan LULC PDFs are map/reference documents, not GIS raster layers; the ESA WorldCover GeoTIFF is used as the LULC dataset instead.
+
+Important: NASA POWER daily values are point/grid-cell data at the supplied Hyderabad coordinates, not a city-wide weather surface. ESA WorldCover is year 2021. SRTM is elevation data, not a 3D building model.

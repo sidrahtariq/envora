@@ -1,0 +1,51 @@
+{
+  "_meta": {
+    "label": "Planning Baseline",
+    "note": "Illustrative planning inputs, not measured ENVORA dataset values. Edit freely; the app reads this file at start-up.",
+    "version": "1.0",
+    "date": "2026-11"
+  },
+  "it_load_mw": 20,
+  "pue": 1.35,
+  "utilisation_pct": 85,
+  "operating_hours_per_year": 8760,
+  "wue_l_per_kwh": 1.2,
+  "emission_factor_kg_per_kwh": 0.7,
+  "assessment_years": 10,
+  "land_ha_per_it_mw": 0.75,
+  "cooling_technology": "Water-cooled",
+  "default_site_requirement": {
+    "required_land_ha": 15,
+    "water_priority": "moderate"
+  },
+  "hours_per_year_limits": [
+    1,
+    8760
+  ],
+  "input_limits": {
+    "it_load_mw": [
+      0.5,
+      500
+    ],
+    "pue": [
+      1.05,
+      2.5
+    ],
+    "utilisation_pct": [
+      5,
+      100
+    ],
+    "wue_l_per_kwh": [
+      0,
+      5
+    ],
+    "emission_factor_kg_per_kwh": [
+      0,
+      1.5
+    ],
+    "assessment_years": [
+      1,
+      30
+    ]
+  }
+}

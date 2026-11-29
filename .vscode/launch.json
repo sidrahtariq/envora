@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "ENVORA API", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/run.py", "console": "integratedTerminal" },
+    { "name": "ENVORA tests", "type": "debugpy", "request": "launch", "module": "pytest", "args": ["-q", "tests"], "console": "integratedTerminal" }
+  ]
+}

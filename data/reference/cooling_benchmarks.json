@@ -1,0 +1,129 @@
+{
+  "_meta": {
+    "label": "Reference Benchmark",
+    "status": "Illustrative starter planning assumptions - not verified vendor specifications or measured site performance. Replace with documented engineering references.",
+    "date": "2026-11",
+    "source": "ENVORA starter planning baseline"
+  },
+  "technologies": [
+    {
+      "id": "air",
+      "name": "Air-cooled",
+      "pue_range": [
+        1.25,
+        1.6
+      ],
+      "wue_range": [
+        0.0,
+        0.2
+      ],
+      "complexity": 2,
+      "capex_index": 2,
+      "stress_driver": "dry_bulb",
+      "advantages": [
+        "Near-zero water consumption",
+        "Simple operation and maintenance",
+        "No water-treatment or blow-down handling"
+      ],
+      "limitations": [
+        "Efficiency falls as dry-bulb temperature rises",
+        "Higher fan and compressor energy in hot weather",
+        "Larger plant footprint"
+      ],
+      "recommended_conditions": "Cool or moderate climates, or sites where water is scarce or restricted"
+    },
+    {
+      "id": "water",
+      "name": "Water-cooled",
+      "pue_range": [
+        1.15,
+        1.35
+      ],
+      "wue_range": [
+        1.2,
+        2.5
+      ],
+      "complexity": 4,
+      "capex_index": 4,
+      "stress_driver": "wet_bulb",
+      "advantages": [
+        "Best energy efficiency in hot climates",
+        "Compact heat-rejection plant",
+        "Mature chilled-water technology"
+      ],
+      "limitations": [
+        "Highest water consumption",
+        "Needs water supply security and treatment",
+        "Cooling-tower maintenance and Legionella control"
+      ],
+      "recommended_conditions": "Hot climates with reliable, verified water supply and strong energy-efficiency priority"
+    },
+    {
+      "id": "evaporative",
+      "name": "Evaporative",
+      "pue_range": [
+        1.15,
+        1.35
+      ],
+      "wue_range": [
+        0.8,
+        2.0
+      ],
+      "complexity": 3,
+      "capex_index": 3,
+      "stress_driver": "wet_bulb_depression",
+      "advantages": [
+        "Very good efficiency where air is dry",
+        "Lower compressor energy than air-cooled",
+        "Moderate capital cost"
+      ],
+      "limitations": [
+        "Effectiveness drops in humid (monsoon) periods",
+        "Significant water use",
+        "Water quality and scaling management"
+      ],
+      "recommended_conditions": "Hot, dry seasons with low wet-bulb temperature and acceptable water availability"
+    },
+    {
+      "id": "hybrid",
+      "name": "Hybrid",
+      "pue_range": [
+        1.18,
+        1.45
+      ],
+      "wue_range": [
+        0.3,
+        1.2
+      ],
+      "complexity": 5,
+      "capex_index": 5,
+      "stress_driver": "mixed",
+      "advantages": [
+        "Adapts operating mode to season and water constraint",
+        "Lower peak water use than fully wet systems",
+        "Resilient to monsoon humidity and hot spells"
+      ],
+      "limitations": [
+        "Highest design and control complexity",
+        "Higher capital cost",
+        "Needs commissioning and operator expertise"
+      ],
+      "recommended_conditions": "Variable climates, water-constrained sites needing efficiency in peak heat"
+    }
+  ],
+  "climate_stress_definition": {
+    "hot_day_threshold_c": 35,
+    "dry_bulb_reference_range_c": [
+      25,
+      40
+    ],
+    "wet_bulb_reference_range_c": [
+      14,
+      26
+    ],
+    "wet_bulb_depression_reference_range_c": [
+      3,
+      16
+    ]
+  }
+}

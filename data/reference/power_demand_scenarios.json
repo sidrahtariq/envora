@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "label": "Planning Baseline",
+    "note": "Reference demand-growth scenarios for forward-looking planning (not forecasts of CEA)."
+  },
+  "scenarios": [
+    {
+      "id": "low",
+      "name": "Low growth",
+      "annual_growth_pct": 3.0
+    },
+    {
+      "id": "base",
+      "name": "Reference growth",
+      "annual_growth_pct": 5.0
+    },
+    {
+      "id": "high",
+      "name": "High growth",
+      "annual_growth_pct": 7.5
+    }
+  ],
+  "horizon_years": 10
+}

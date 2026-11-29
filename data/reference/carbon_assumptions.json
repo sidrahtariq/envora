@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "label": "Planning Baseline",
+    "note": "Illustrative emissions factor 0.70 kg CO2/kWh is a planning input. ENVORA also derives fleet intensities from the CEA CO2 database (Derived Analysis)."
+  },
+  "default_factor_kg_per_kwh": 0.7,
+  "factor_options": [
+    {
+      "id": "illustrative",
+      "name": "Illustrative planning factor",
+      "kg_per_kwh": 0.7
+    },
+    {
+      "id": "low_carbon",
+      "name": "Low-carbon supply (illustrative)",
+      "kg_per_kwh": 0.25
+    },
+    {
+      "id": "high",
+      "name": "Coal-heavy supply (illustrative)",
+      "kg_per_kwh": 0.95
+    }
+  ],
+  "annual_grid_decarbonisation_pct": 0.0,
+  "carbon_context_range_t_per_mwh": [
+    0.2,
+    1.0
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "label": "Illustrative Scenario",
+    "note": "Same assumptions, three facility sizes."
+  },
+  "presets": [
+    {
+      "id": "small",
+      "name": "Small facility",
+      "it_load_mw": 10,
+      "pue": 1.35,
+      "utilisation_pct": 85,
+      "wue_l_per_kwh": 1.2,
+      "operating_hours_per_year": 8760,
+      "emission_factor_kg_per_kwh": 0.7,
+      "assessment_years": 10
+    },
+    {
+      "id": "medium",
+      "name": "Medium facility",
+      "it_load_mw": 20,
+      "pue": 1.35,
+      "utilisation_pct": 85,
+      "wue_l_per_kwh": 1.2,
+      "operating_hours_per_year": 8760,
+      "emission_factor_kg_per_kwh": 0.7,
+      "assessment_years": 10
+    },
+    {
+      "id": "large",
+      "name": "Large facility",
+      "it_load_mw": 40,
+      "pue": 1.35,
+      "utilisation_pct": 85,
+      "wue_l_per_kwh": 1.2,
+      "operating_hours_per_year": 8760,
+      "emission_factor_kg_per_kwh": 0.7,
+      "assessment_years": 10
+    }
+  ]
+}

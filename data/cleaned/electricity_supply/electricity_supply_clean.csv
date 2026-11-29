@@ -1,0 +1,548 @@
+report_month,period_type,period_label,entity,energy_requirement_mu,energy_supplied_mu,energy_not_supplied_mu,energy_not_supplied_pct,source_pdf,entity_type
+2025-04,monthly,April 2025,Chandigarh,150.0,150.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Delhi,3181.0,3180.0,1.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Haryana,5224.0,5210.0,14.0,0.3,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Himachal Pradesh,1022.0,1019.0,3.0,0.3,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,UT of J&K and Ladakh,1625.0,1624.0,1.0,0.1,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Punjab,5247.0,5227.0,20.0,0.4,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Rajasthan,8842.0,8842.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Uttar Pradesh,13075.0,13072.0,3.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Uttarakhand,1325.0,1317.0,8.0,0.6,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Northern Region (##),39821.0,39772.0,49.0,0.1,Power_Supply_Position_-_Energy_6756.pdf,regional_or_national_total
+2025-04,monthly,April 2025,Chhattisgarh,4298.0,4298.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Gujarat,14834.0,14834.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Madhya Pradesh,9199.0,9199.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Maharashtra,19769.0,19769.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Dadra & Nagar Haveli and Daman & Diu,963.0,963.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Goa,534.0,534.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Western Region (##),50786.0,50786.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,regional_or_national_total
+2025-04,monthly,April 2025,Andhra Pradesh,7134.0,7134.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Telangana,7354.0,7354.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Karnataka,8780.0,8780.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Kerala,2848.0,2848.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Tamil Nadu,11902.0,11902.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Puducherry,321.0,320.0,1.0,0.3,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Lakshadweep (#),7.0,7.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Others,4.0,4.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Southern Region (##),38342.0,38341.0,1.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,regional_or_national_total
+2025-04,monthly,April 2025,Bihar,3644.0,3644.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,DVC,2111.0,2111.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Jharkhand,1255.0,1255.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Odisha,3773.0,3773.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,West Bengal,6630.0,6630.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Sikkim,46.0,46.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Andaman- Nicobar (#),37.0,36.0,1.0,2.7,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Eastern Region (##),17464.0,17464.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,regional_or_national_total
+2025-04,monthly,April 2025,Arunachal Pradesh,86.0,86.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Assam,1012.0,1012.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Manipur,88.0,86.0,2.0,2.3,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Meghalaya,164.0,164.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Mizoram,60.0,60.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Nagaland,76.0,76.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,Tripura (*),166.0,166.0,0.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,state_or_utility
+2025-04,monthly,April 2025,North-Eastern Region (##),1653.0,1651.0,2.0,0.1,Power_Supply_Position_-_Energy_6756.pdf,regional_or_national_total
+2025-04,monthly,April 2025,All India,148066.0,148013.0,53.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,regional_or_national_total
+2025-07,monthly,July 2025,Chandigarh,212.0,212.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Chandigarh,767.0,767.0,1.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Delhi,4227.0,4227.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Delhi,15530.0,15526.0,4.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Haryana,7948.0,7946.0,2.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Haryana,26764.0,26702.0,62.0,0.2,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Himachal Pradesh,1220.0,1215.0,5.0,0.4,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Himachal Pradesh,4607.0,4591.0,16.0,0.4,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,UT of J&K and Ladakh,1622.0,1621.0,1.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",UT of J&K and Ladakh,6475.0,6468.0,7.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Punjab,9501.0,9500.0,1.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Punjab,30385.0,30360.0,25.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Rajasthan,8553.0,8553.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Rajasthan,36589.0,36589.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Uttar Pradesh,16998.0,16995.0,3.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Uttar Pradesh,63027.0,63017.0,9.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Uttarakhand,1557.0,1551.0,6.0,0.4,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Uttarakhand,5983.0,5968.0,15.0,0.3,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Northern Region (##),51973.0,51955.0,18.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,cumulative_ytd,"April,2025 to July,2025",Northern Region (##),190670.0,190531.0,140.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,monthly,July 2025,Chhattisgarh,3236.0,3236.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Chhattisgarh,14710.0,14707.0,3.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Gujarat,12522.0,12522.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Gujarat,54274.0,54274.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Madhya Pradesh,7294.0,7294.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Madhya Pradesh,32462.0,32460.0,2.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Maharashtra,17772.0,17772.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Maharashtra,70167.0,70166.0,1.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Dadra & Nagar Haveli and Daman & Diu,990.0,990.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Dadra & Nagar Haveli and Daman & Diu,3835.0,3835.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Goa,441.0,441.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Goa,1927.0,1927.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Western Region (##),43401.0,43400.0,1.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,cumulative_ytd,"April,2025 to July,2025",Western Region (##),181872.0,181866.0,6.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,monthly,July 2025,Andhra Pradesh,6922.0,6922.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Andhra Pradesh,27393.0,27393.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Telangana,7563.0,7563.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Telangana,27254.0,27254.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Karnataka,7450.0,7450.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Karnataka,30395.0,30395.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Kerala,2352.0,2352.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Kerala,10366.0,10366.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Tamil Nadu,12178.0,12178.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Tamil Nadu,46995.0,46995.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Puducherry,332.0,331.0,1.0,0.3,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Puducherry,1280.0,1278.0,2.0,0.2,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Lakshadweep (#),6.0,6.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Lakshadweep (#),25.0,25.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Southern Region (##),36801.0,36800.0,1.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,cumulative_ytd,"April,2025 to July,2025",Southern Region (##),143700.0,143697.0,2.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,monthly,July 2025,Bihar,4980.0,4973.0,7.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Bihar,17696.0,17686.0,10.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,DVC,2074.0,2074.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",DVC,8442.0,8441.0,1.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Jharkhand,1316.0,1314.0,2.0,0.2,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Jharkhand,5247.0,5243.0,3.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Odisha,4128.0,4128.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Odisha,15957.0,15955.0,2.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,West Bengal,6946.0,6937.0,9.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",West Bengal,27591.0,27563.0,28.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Sikkim,43.0,43.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Sikkim,171.0,171.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Andaman- Nicobar (#),37.0,34.0,3.0,8.1,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Andaman- Nicobar (#),144.0,139.0,5.0,3.8,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Eastern Region (##),19491.0,19472.0,19.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,cumulative_ytd,"April,2025 to July,2025",Eastern Region (##),75128.0,75083.0,45.0,0.1,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,monthly,July 2025,Arunachal Pradesh,118.0,118.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Arunachal Pradesh,401.0,401.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Assam,1530.0,1530.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Assam,5036.0,5036.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Manipur,100.0,100.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Manipur,373.0,371.0,2.0,0.6,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Meghalaya,167.0,167.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Meghalaya,661.0,661.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Mizoram,63.0,63.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Mizoram,240.0,240.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Nagaland,97.0,97.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Nagaland,341.0,341.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,Tripura (*),185.0,185.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,cumulative_ytd,"April,2025 to July,2025",Tripura (*),697.0,697.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,state_or_utility
+2025-07,monthly,July 2025,North-Eastern Region (##),2260.0,2260.0,0.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,cumulative_ytd,"April,2025 to July,2025",North-Eastern Region (##),7752.0,7750.0,2.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,monthly,July 2025,All India,153925.0,153887.0,38.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,cumulative_ytd,"April,2025 to July,2025",All India,599122.0,598927.0,195.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-10,monthly,October 2025,Chandigarh,132.0,132.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Chandigarh,1277.0,1276.0,1.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Delhi,2828.0,2828.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Delhi,26264.0,26257.0,7.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Haryana,5454.0,5454.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Haryana,46221.0,46156.0,65.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Himachal Pradesh,1057.0,1054.0,3.0,0.3,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Himachal Pradesh,7988.0,7958.0,30.0,0.4,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,UT of J&K and Ladakh,1586.0,1586.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",UT of J&K and Ladakh,11064.0,11053.0,11.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Punjab,5343.0,5343.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Punjab,51459.0,51433.0,26.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Rajasthan,8003.0,8003.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Rajasthan,63426.0,63426.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Uttar Pradesh,12648.0,12636.0,12.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Uttar Pradesh,107894.0,107869.0,26.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Uttarakhand,1219.0,1214.0,5.0,0.4,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Uttarakhand,10090.0,10049.0,41.0,0.4,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Northern Region (##),38413.0,38392.0,21.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,cumulative_ytd,"April,2025 to October,2025",Northern Region (##),326641.0,326436.0,206.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,monthly,October 2025,Chhattisgarh,3116.0,3116.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Chhattisgarh,25627.0,25621.0,6.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Gujarat,12065.0,12065.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Gujarat,92585.0,92585.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Madhya Pradesh,7476.0,7476.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Madhya Pradesh,55823.0,55820.0,2.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Maharashtra,15399.0,15399.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Maharashtra,116187.0,116179.0,8.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Dadra & Nagar Haveli and Daman & Diu,905.0,905.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Dadra & Nagar Haveli and Daman & Diu,6606.0,6606.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Goa,448.0,448.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Goa,3232.0,3232.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Western Region (##),40562.0,40562.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,cumulative_ytd,"April,2025 to October,2025",Western Region (##),307943.0,307926.0,17.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,monthly,October 2025,Andhra Pradesh,6235.0,6234.0,1.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Andhra Pradesh,47132.0,47128.0,3.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Telangana,6582.0,6580.0,2.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Telangana,48320.0,48317.0,4.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Karnataka,6890.0,6887.0,3.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Karnataka,50944.0,50939.0,6.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Kerala,2614.0,2613.0,1.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Kerala,17935.0,17934.0,1.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Tamil Nadu,10171.0,10168.0,3.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Tamil Nadu,79567.0,79562.0,5.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Puducherry,285.0,285.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Puducherry,2164.0,2161.0,3.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Lakshadweep (#),6.0,6.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Lakshadweep (#),42.0,42.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Southern Region (##),32782.0,32771.0,11.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,cumulative_ytd,"April,2025 to October,2025",Southern Region (##),246091.0,246069.0,22.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,monthly,October 2025,Bihar,3954.0,3953.0,1.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Bihar,31340.0,31329.0,12.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,DVC,2036.0,2035.0,1.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",DVC,14620.0,14619.0,2.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Jharkhand,1300.0,1300.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Jharkhand,9298.0,9294.0,4.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Odisha,3753.0,3752.0,1.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Odisha,27896.0,27893.0,3.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,West Bengal,6307.0,6305.0,2.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",West Bengal,47483.0,47453.0,30.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Sikkim,35.0,35.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Sikkim,282.0,282.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Andaman- Nicobar (#)(**),33.0,31.0,2.0,6.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Andaman- Nicobar (#)(**),247.0,232.0,15.0,6.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Eastern Region (##),17389.0,17385.0,4.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,cumulative_ytd,"April,2025 to October,2025",Eastern Region (##),130955.0,130904.0,51.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,monthly,October 2025,Arunachal Pradesh,96.0,96.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Arunachal Pradesh,727.0,727.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Assam,1263.0,1262.0,1.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Assam,9161.0,9161.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Manipur,96.0,96.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Manipur,657.0,654.0,3.0,0.4,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Meghalaya,173.0,173.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Meghalaya,1172.0,1172.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Mizoram,63.0,63.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Mizoram,427.0,427.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Nagaland,90.0,90.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Nagaland,618.0,618.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,Tripura (*),187.0,187.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,cumulative_ytd,"April,2025 to October,2025",Tripura (*),1253.0,1253.0,0.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,state_or_utility
+2025-10,monthly,October 2025,North-Eastern Region (##),1968.0,1967.0,1.0,0.1,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,cumulative_ytd,"April,2025 to October,2025",North-Eastern Region (##),14098.0,14095.0,3.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,monthly,October 2025,All India,131114.0,131077.0,37.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,cumulative_ytd,"April,2025 to October,2025",All India,1025728.0,1025430.0,299.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2026-06,monthly,June 2026,Chandigarh,214.0,214.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Chandigarh,546.0,546.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Delhi,4341.0,4340.0,1.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Delhi,11744.0,11741.0,3.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Haryana,7698.0,7666.0,32.0,0.4,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Haryana,19976.0,19882.0,95.0,0.5,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Himachal Pradesh,1138.0,1136.0,2.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Himachal Pradesh,3132.0,3124.0,8.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,UT of J&K and Ladakh,1584.0,1569.0,15.0,0.9,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",UT of J&K and Ladakh,4769.0,4739.0,30.0,0.6,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Punjab,9086.0,9044.0,42.0,0.5,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Punjab,21468.0,21290.0,178.0,0.8,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Rajasthan,9554.0,9554.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Rajasthan,27346.0,27346.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Uttar Pradesh,18842.0,18842.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Uttar Pradesh,49436.0,49426.0,10.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Uttarakhand,1685.0,1681.0,4.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Uttarakhand,4568.0,4535.0,33.0,0.7,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Northern Region (##),54336.0,54240.0,96.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,cumulative_ytd,"April,2026 to June,2026",Northern Region (##),143459.0,143103.0,356.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,monthly,June 2026,Chhattisgarh,3854.0,3850.0,4.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Chhattisgarh,12552.0,12536.0,16.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Gujarat,16225.0,16204.0,21.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Gujarat,45792.0,45735.0,57.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Madhya Pradesh,8429.0,8419.0,10.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Madhya Pradesh,26940.0,26903.0,37.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Maharashtra,18552.0,18531.0,21.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Maharashtra,57721.0,57556.0,164.0,0.3,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Dadra & Nagar Haveli and Daman & Diu,951.0,951.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Dadra & Nagar Haveli and Daman & Diu,2685.0,2685.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Goa,487.0,487.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Goa,1547.0,1547.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Western Region (##),49806.0,49751.0,55.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,cumulative_ytd,"April,2026 to June,2026",Western Region (##),151174.0,150899.0,274.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,monthly,June 2026,Andhra Pradesh,7628.0,7625.0,3.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Andhra Pradesh,23896.0,23893.0,3.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Telangana,7001.0,6998.0,3.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Telangana,23034.0,23030.0,4.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Karnataka,8225.0,8222.0,3.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Karnataka,27865.0,27847.0,17.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Keralam,2648.0,2639.0,9.0,0.3,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Keralam,8927.0,8910.0,17.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Tamil Nadu,12340.0,12336.0,4.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Tamil Nadu,37600.0,37595.0,5.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Puducherry,341.0,341.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Puducherry,1003.0,1003.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Lakshadweep (#),6.0,6.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Lakshadweep (#),20.0,20.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Southern Region (##),38186.0,38166.0,20.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,cumulative_ytd,"April,2026 to June,2026",Southern Region (##),122338.0,122291.0,47.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,monthly,June 2026,Bihar,5372.0,5371.0,1.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Bihar,14184.0,14182.0,2.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,DVC,2149.0,2148.0,1.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",DVC,6361.0,6360.0,1.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Jharkhand,1575.0,1575.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Jharkhand,4457.0,4456.0,1.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Odisha,4240.0,4239.0,1.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Odisha,12861.0,12860.0,1.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,West Bengal,7454.0,7452.0,2.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",West Bengal,21538.0,21534.0,4.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Sikkim,42.0,42.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Sikkim,134.0,134.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Andaman- Nicobar (#),36.0,36.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Andaman- Nicobar (#),116.0,114.0,2.0,1.6,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Eastern Region (##),20839.0,20834.0,5.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,cumulative_ytd,"April,2026 to June,2026",Eastern Region (##),59554.0,59545.0,9.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,monthly,June 2026,Arunachal Pradesh,102.0,102.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Arunachal Pradesh,283.0,283.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Assam,1415.0,1410.0,5.0,0.4,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Assam,3542.0,3533.0,10.0,0.3,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Manipur,103.0,103.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Manipur,301.0,301.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Meghalaya,183.0,183.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Meghalaya,532.0,532.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Mizoram,61.0,61.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Mizoram,184.0,184.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Nagaland,98.0,97.0,1.0,1.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Nagaland,264.0,264.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,Tripura (*),177.0,177.0,0.0,0.0,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,cumulative_ytd,"April,2026 to June,2026",Tripura (*),490.0,490.0,0.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,state_or_utility
+2026-06,monthly,June 2026,North-Eastern Region (##),2139.0,2134.0,5.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,cumulative_ytd,"April,2026 to June,2026",North-Eastern Region (##),5600.0,5589.0,10.0,0.2,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,monthly,June 2026,All India,165307.0,165125.0,182.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,cumulative_ytd,"April,2026 to June,2026",All India,482124.0,481428.0,696.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-07,monthly,July 2026,Chandigarh,229.0,229.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Chandigarh,775.0,775.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Delhi,4635.0,4634.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Delhi,16379.0,16375.0,3.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Haryana,9133.0,9079.0,54.0,0.6,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Haryana,29110.0,28961.0,149.0,0.5,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Himachal Pradesh,1135.0,1131.0,4.0,0.4,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Himachal Pradesh,4266.0,4255.0,12.0,0.3,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,UT of J&K and Ladakh,1570.0,1562.0,8.0,0.5,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",UT of J&K and Ladakh,6339.0,6301.0,37.0,0.6,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Punjab,10007.0,9940.0,67.0,0.7,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Punjab,31475.0,31230.0,245.0,0.8,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Rajasthan,10416.0,10416.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Rajasthan,37763.0,37763.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Uttar Pradesh,18752.0,18752.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Uttar Pradesh,68188.0,68178.0,10.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Uttarakhand,1664.0,1651.0,13.0,0.8,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Uttarakhand,6231.0,6187.0,45.0,0.7,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Northern Region (##),57758.0,57611.0,147.0,0.3,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,cumulative_ytd,"April,2026 to July,2026",Northern Region (##),201216.0,200715.0,502.0,0.2,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,monthly,July 2026,Chhattisgarh,3768.0,3766.0,2.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Chhattisgarh,16320.0,16302.0,17.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Gujarat,14415.0,14415.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Gujarat,60207.0,60150.0,57.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Madhya Pradesh,8501.0,8501.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Madhya Pradesh,35441.0,35405.0,37.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Maharashtra,16723.0,16716.0,7.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Maharashtra,74444.0,74272.0,171.0,0.2,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Dadra & Nagar Haveli and Daman & Diu,913.0,913.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Dadra & Nagar Haveli and Daman & Diu,3598.0,3598.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Goa,486.0,486.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Goa,2033.0,2033.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Western Region (##),46176.0,46168.0,8.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,cumulative_ytd,"April,2026 to July,2026",Western Region (##),197350.0,197067.0,283.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,monthly,July 2026,Andhra Pradesh,8134.0,8133.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Andhra Pradesh,32030.0,32026.0,4.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Telangana,8187.0,8186.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Telangana,31222.0,31217.0,5.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Karnataka,8867.0,8866.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Karnataka,36732.0,36713.0,18.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Keralam,2706.0,2693.0,13.0,0.5,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Keralam,11633.0,11603.0,29.0,0.3,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Tamil Nadu,13708.0,13707.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Tamil Nadu,51308.0,51302.0,6.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Puducherry,352.0,352.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Puducherry,1355.0,1354.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Lakshadweep (#),6.0,6.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Lakshadweep (#),26.0,26.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Southern Region (##),41957.0,41941.0,16.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,cumulative_ytd,"April,2026 to July,2026",Southern Region (##),164295.0,164232.0,63.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,monthly,July 2026,Bihar,5633.0,5631.0,2.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Bihar,19816.0,19813.0,4.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,DVC,2150.0,2149.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",DVC,8511.0,8509.0,2.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Jharkhand,1535.0,1535.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Jharkhand,5992.0,5991.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Odisha,4200.0,4198.0,2.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Odisha,17061.0,17058.0,3.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,West Bengal,7264.0,7249.0,15.0,0.2,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",West Bengal,28802.0,28783.0,19.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Sikkim,38.0,38.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Sikkim,172.0,172.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Andaman- Nicobar (#),39.0,39.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Andaman- Nicobar (#),155.0,153.0,2.0,1.3,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Eastern Region (##),20827.0,20807.0,20.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,cumulative_ytd,"April,2026 to July,2026",Eastern Region (##),80381.0,80352.0,28.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,monthly,July 2026,Arunachal Pradesh,116.0,116.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Arunachal Pradesh,400.0,399.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Assam,1494.0,1494.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Assam,5036.0,5026.0,10.0,0.2,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Manipur,110.0,110.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Manipur,411.0,411.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Meghalaya,186.0,186.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Meghalaya,718.0,718.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Mizoram,67.0,67.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Mizoram,251.0,251.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Nagaland,100.0,100.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Nagaland,364.0,364.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,Tripura (*),178.0,178.0,0.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,cumulative_ytd,"April,2026 to July,2026",Tripura (*),669.0,669.0,0.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,state_or_utility
+2026-07,monthly,July 2026,North-Eastern Region (##),2253.0,2252.0,1.0,0.0,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,cumulative_ytd,"April,2026 to July,2026",North-Eastern Region (##),7853.0,7841.0,11.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,monthly,July 2026,All India,168971.0,168779.0,192.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,cumulative_ytd,"April,2026 to July,2026",All India,651095.0,650207.0,887.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-08,monthly,August 2026,Chandigarh,226.0,226.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Chandigarh,1001.0,1001.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Delhi,4397.0,4396.0,1.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Delhi,20775.0,20772.0,4.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Haryana,8604.0,8592.0,12.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Haryana,37714.0,37553.0,161.0,0.4,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Himachal Pradesh,1118.0,1114.0,4.0,0.4,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Himachal Pradesh,5384.0,5368.0,16.0,0.3,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,UT of J&K and Ladakh,1589.0,1582.0,7.0,0.4,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",UT of J&K and Ladakh,7927.0,7884.0,44.0,0.6,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Punjab,10585.0,10531.0,54.0,0.5,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Punjab,42061.0,41760.0,300.0,0.7,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Rajasthan,10517.0,10517.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Rajasthan,48279.0,48279.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Uttar Pradesh,17790.0,17790.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Uttar Pradesh,85979.0,85969.0,10.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Uttarakhand,1552.0,1538.0,14.0,0.9,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Uttarakhand,7783.0,7725.0,58.0,0.8,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Northern Region (##),56566.0,56475.0,91.0,0.2,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,cumulative_ytd,"April,2026 to August,2026",Northern Region (##),257783.0,257190.0,593.0,0.2,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,monthly,August 2026,Chhattisgarh,3722.0,3707.0,15.0,0.4,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Chhattisgarh,20042.0,20009.0,32.0,0.2,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Gujarat,14767.0,14758.0,9.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Gujarat,74974.0,74907.0,67.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Madhya Pradesh,8107.0,8107.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Madhya Pradesh,43548.0,43512.0,37.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Maharashtra,16448.0,16427.0,21.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Maharashtra,90892.0,90699.0,192.0,0.2,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Dadra & Nagar Haveli and Daman & Diu,942.0,942.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Dadra & Nagar Haveli and Daman & Diu,4541.0,4541.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Goa,480.0,478.0,2.0,0.4,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Goa,2513.0,2511.0,2.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Western Region (##),45786.0,45738.0,48.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,cumulative_ytd,"April,2026 to August,2026",Western Region (##),243136.0,242806.0,330.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,monthly,August 2026,Andhra Pradesh,8392.0,8390.0,2.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Andhra Pradesh,40422.0,40416.0,6.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Telangana,8924.0,8922.0,2.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Telangana,40145.0,40139.0,7.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Karnataka,8932.0,8930.0,2.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Karnataka,45664.0,45643.0,21.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Keralam,2623.0,2621.0,2.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Keralam,14255.0,14224.0,31.0,0.2,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Tamil Nadu,12672.0,12669.0,3.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Tamil Nadu,63980.0,63971.0,9.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Puducherry,324.0,324.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Puducherry,1679.0,1678.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Lakshadweep (#),6.0,6.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Lakshadweep (#),32.0,32.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Southern Region (##),41870.0,41859.0,11.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,cumulative_ytd,"April,2026 to August,2026",Southern Region (##),206165.0,206091.0,74.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,monthly,August 2026,Bihar,5862.0,5862.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Bihar,25679.0,25675.0,4.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,DVC,2194.0,2194.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",DVC,10705.0,10703.0,2.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Jharkhand,1616.0,1616.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Jharkhand,7607.0,7606.0,1.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Odisha,4182.0,4182.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Odisha,21243.0,21240.0,3.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,West Bengal,7491.0,7442.0,49.0,0.7,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",West Bengal,36293.0,36225.0,68.0,0.2,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Sikkim,37.0,37.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Sikkim,209.0,209.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Andaman- Nicobar (#),38.0,38.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Andaman- Nicobar (#),193.0,191.0,2.0,1.2,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Eastern Region (##),21389.0,21339.0,50.0,0.2,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,cumulative_ytd,"April,2026 to August,2026",Eastern Region (##),101770.0,101691.0,79.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,monthly,August 2026,Arunachal Pradesh,114.0,114.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Arunachal Pradesh,513.0,513.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Assam,1566.0,1566.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Assam,6602.0,6592.0,10.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Manipur,116.0,114.0,2.0,1.7,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Manipur,527.0,526.0,2.0,0.3,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Meghalaya,197.0,197.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Meghalaya,915.0,915.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Mizoram,69.0,69.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Mizoram,320.0,320.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Nagaland,107.0,107.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Nagaland,471.0,471.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,Tripura (*),194.0,194.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,cumulative_ytd,"April,2026 to August,2026",Tripura (*),863.0,863.0,0.0,0.0,Power_Supply_Position_-_Energy_11025.pdf,state_or_utility
+2026-08,monthly,August 2026,North-Eastern Region (##),2363.0,2361.0,2.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,cumulative_ytd,"April,2026 to August,2026",North-Eastern Region (##),10216.0,10202.0,13.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,monthly,August 2026,All India,167975.0,167773.0,202.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,cumulative_ytd,"April,2026 to August,2026",All India,819070.0,817980.0,1090.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-10,monthly,October 2026,Chandigarh,140.0,140.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Chandigarh,1337.0,1337.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Delhi,3230.0,3229.0,1.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Delhi,27978.0,27973.0,5.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Haryana,6167.0,6167.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Haryana,51893.0,51661.0,231.0,0.4,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Himachal Pradesh,1137.0,1117.0,20.0,1.8,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Himachal Pradesh,7653.0,7612.0,41.0,0.5,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,UT of J&K and Ladakh,1510.0,1492.0,18.0,1.2,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",UT of J&K and Ladakh,10943.0,10868.0,74.0,0.7,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Punjab,6404.0,6373.0,31.0,0.5,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Punjab,58234.0,57872.0,362.0,0.6,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Rajasthan,10107.0,10107.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Rajasthan,68866.0,68866.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Uttar Pradesh,13324.0,13324.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Uttar Pradesh,114466.0,114457.0,10.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Uttarakhand,1306.0,1294.0,12.0,0.9,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Uttarakhand,10538.0,10449.0,89.0,0.8,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Northern Region (##),43539.0,43458.0,81.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,cumulative_ytd,"April,2026 to October,2026",Northern Region (##),353188.0,352375.0,813.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,monthly,October 2026,Chhattisgarh,4233.0,4145.0,88.0,2.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Chhattisgarh,27924.0,27741.0,183.0,0.7,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Gujarat,16475.0,16422.0,53.0,0.3,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Gujarat,105937.0,105817.0,120.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Madhya Pradesh,10153.0,10153.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Madhya Pradesh,61621.0,61584.0,37.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Maharashtra,20272.0,20245.0,27.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Maharashtra,129385.0,129123.0,262.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Dadra & Nagar Haveli and Daman & Diu,968.0,968.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Dadra & Nagar Haveli and Daman & Diu,6475.0,6475.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Goa,517.0,517.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Goa,3499.0,3497.0,2.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Western Region (##),54036.0,53868.0,168.0,0.3,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,cumulative_ytd,"April,2026 to October,2026",Western Region (##),344291.0,343686.0,604.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,monthly,October 2026,Andhra Pradesh,7897.0,7889.0,8.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Andhra Pradesh,56287.0,56244.0,43.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Telangana,9708.0,9675.0,33.0,0.3,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Telangana,58693.0,58645.0,47.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Karnataka,9459.0,9448.0,11.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Karnataka,64531.0,64455.0,76.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Keralam,2888.0,2884.0,4.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Keralam,20017.0,19927.0,90.0,0.4,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Tamil Nadu,11534.0,11521.0,13.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Tamil Nadu,87706.0,87674.0,32.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Puducherry,311.0,310.0,1.0,0.3,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Puducherry,2310.0,2308.0,2.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Lakshadweep (#),6.0,6.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Lakshadweep (#),44.0,44.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Southern Region (##),41801.0,41732.0,69.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,cumulative_ytd,"April,2026 to October,2026",Southern Region (##),289572.0,289282.0,291.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,monthly,October 2026,Bihar,4507.0,4496.0,11.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Bihar,35117.0,35100.0,18.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,DVC,2082.0,2079.0,3.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",DVC,14873.0,14868.0,5.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Jharkhand,1442.0,1441.0,1.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Jharkhand,10449.0,10446.0,3.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Odisha,4280.0,4276.0,4.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Odisha,29594.0,29585.0,9.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,West Bengal,6868.0,6859.0,9.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",West Bengal,50059.0,49979.0,80.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Sikkim,31.0,31.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Sikkim,275.0,275.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Andaman- Nicobar (#),39.0,39.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Andaman- Nicobar (#),269.0,266.0,3.0,1.1,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Eastern Region (##),19219.0,19190.0,29.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,cumulative_ytd,"April,2026 to October,2026",Eastern Region (##),140416.0,140301.0,115.0,0.1,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,monthly,October 2026,Arunachal Pradesh,98.0,98.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Arunachal Pradesh,725.0,725.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Assam,1200.0,1196.0,4.0,0.3,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Assam,9239.0,9224.0,15.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Manipur,111.0,109.0,2.0,1.8,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Manipur,753.0,745.0,8.0,1.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Meghalaya,167.0,167.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Meghalaya,1252.0,1252.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Mizoram,70.0,70.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Mizoram,456.0,456.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Nagaland,95.0,95.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Nagaland,666.0,666.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,Tripura (*),196.0,196.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,cumulative_ytd,"April,2026 to October,2026",Tripura (*),1258.0,1258.0,0.0,0.0,Power_Supply_Position_-_Energy_13018(1).pdf,state_or_utility
+2026-10,monthly,October 2026,North-Eastern Region (##),1937.0,1931.0,6.0,0.3,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,cumulative_ytd,"April,2026 to October,2026",North-Eastern Region (##),14354.0,14330.0,24.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,monthly,October 2026,All India,160532.0,160179.0,353.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,cumulative_ytd,"April,2026 to October,2026",All India,1141821.0,1139974.0,1847.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total

@@ -1,0 +1,12 @@
+{
+  "name": "envora",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start": "python run.py",
+    "test": "python -m pytest -q tests"
+  }
+}

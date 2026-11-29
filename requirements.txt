@@ -1,0 +1,12 @@
+# ENVORA backend - Python 3.10+
+starlette>=0.40
+uvicorn>=0.30
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+tifffile>=2024.1
+Pillow>=10.0
+pydantic>=2.5
+httpx>=0.27        # required by starlette.testclient (tests only)
+pytest>=8.0        # tests only

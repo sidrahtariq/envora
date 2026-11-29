@@ -1,0 +1,222 @@
+{
+  "generated": "2026-11-29T03:34:18.569138+00:00",
+  "processing_version": "envora-pipeline-1.0",
+  "alignment": {
+    "method": "SRTM (1 arc-second, pixel-is-point) is block-averaged 9x9 and WorldCover (10 m) is class-fractioned over 30x30 pixels onto a common 400x400 grid (cell = 0.0025 deg, ~0.27 km). No interpolation; each source pixel belongs to exactly one cell. Nodata (WorldCover 0) is excluded from fractions; SRTM contains no nodata pixels in this tile.",
+    "crs": "EPSG:4326",
+    "grid_bounds": [
+      78.0,
+      17.0,
+      79.0,
+      18.0
+    ]
+  },
+  "datasets": [
+    {
+      "id": "waterbodies",
+      "name": "Telangana Waterbody Dataset",
+      "source": "NRSC/SAC wetland & waterbody layer (hydrological layer)",
+      "files": [
+        "water_bodies/telangana_water_bodies_clean.gpkg",
+        "..._geojson.zip",
+        "..._attributes.csv"
+      ],
+      "format": "GeoPackage (EPSG:7755) / GeoJSON (EPSG:4326) / CSV",
+      "records": 48192,
+      "date_range": "Not stated in source",
+      "coverage": "Telangana state (lon 77.27-81.28, lat 15.84-19.88)",
+      "units": "area_ha, area_km2, WGS84 degrees",
+      "total_area_ha": 458177.1358685784,
+      "limitations": "Maps wetlands/waterbodies only; not groundwater availability, withdrawal permissions or supply capacity.",
+      "used_by": [
+        "site",
+        "twin",
+        "capacity",
+        "overview"
+      ],
+      "label": "Observed Data"
+    },
+    {
+      "id": "cea_electricity",
+      "name": "CEA Power Supply Position (energy)",
+      "source": "Central Electricity Authority monthly reports (7 PDFs)",
+      "files": [
+        "electricity_supply/electricity_supply_clean.csv",
+        "telangana_..._clean.csv",
+        "all_india_..._clean.csv"
+      ],
+      "format": "CSV",
+      "records": 547,
+      "date_range": "2025-04 to 2026-10 (7 report months; gaps not interpolated)",
+      "coverage": "States/utilities, regions, All India",
+      "units": "MU (million units); pct as printed",
+      "limitations": "State/region statistics - not facility-level spare capacity. Monthly and cumulative-YTD records are kept strictly separate.",
+      "used_by": [
+        "risk",
+        "capacity",
+        "site",
+        "overview"
+      ],
+      "label": "Observed Data"
+    },
+    {
+      "id": "cea_co2",
+      "name": "CEA CO2 Baseline Database v22.0",
+      "source": "Central Electricity Authority",
+      "files": [
+        "carbon_emissions/carbon_emissions_clean_wide.csv",
+        "..._long.csv",
+        "climate_terrain/CEA_Main_Data_clean.csv"
+      ],
+      "format": "CSV/XLSX",
+      "records": 2728,
+      "date_range": "FY 2017-18 to FY 2025-26",
+      "coverage": "India plant/unit level",
+      "units": "t CO2, GWh, t CO2/MWh",
+      "limitations": "Plant/unit generation and emissions; not emissions of a proposed data centre. Two package versions are retained (package A: 2728 x 56; package B: 2728 x 56) and are not merged.",
+      "used_by": [
+        "whatif",
+        "site",
+        "capacity",
+        "overview"
+      ],
+      "label": "Observed Data"
+    },
+    {
+      "id": "nasa_power",
+      "name": "NASA POWER Daily Climate",
+      "source": "NASA POWER (MERRA-2 / CERES SYN1deg)",
+      "files": [
+        "climate_terrain/NASA_POWER_Hyderabad_daily_clean.csv"
+      ],
+      "format": "CSV",
+      "records": 4350,
+      "date_range": "2015-01-01 to 2026-11-28",
+      "coverage": "Single grid cell, lat 17.385 lon 78.4867 (0.5x0.625 deg MERRA-2 cell)",
+      "units": "T2M/T2M_MAX/T2M_MIN degC; PRECTOTCORR mm/day; RH2M %; WS10M m/s; ALLSKY_SFC_SW_DWN kWh/m2/day",
+      "limitations": "Regional Coverage Indicator: one grid cell, not a city-wide weather surface. Missing values (-999) kept blank.",
+      "used_by": [
+        "risk",
+        "cooling",
+        "site",
+        "capacity"
+      ],
+      "label": "Observed Data"
+    },
+    {
+      "id": "srtm",
+      "name": "SRTM Elevation (SRTMGL1, N17E078)",
+      "source": "NASA/USGS SRTM",
+      "files": [
+        "climate_terrain/SRTMGL1_Hyderabad_region_30m_clean.tif"
+      ],
+      "format": "GeoTIFF int16, EPSG:4326, 3601x3601 @ 1 arc-sec (~30 m)",
+      "records": 12967201,
+      "date_range": "2000 (SRTM mission)",
+      "coverage": "lon 78-79E, lat 17-18N",
+      "units": "metres",
+      "limitations": "Surface elevation; no buildings or street geometry.",
+      "used_by": [
+        "site",
+        "twin",
+        "risk"
+      ],
+      "label": "Observed Data"
+    },
+    {
+      "id": "worldcover",
+      "name": "ESA WorldCover 2021 v200",
+      "source": "ESA WorldCover",
+      "files": [
+        "climate_terrain/ESA_WorldCover_2021_Hyderabad_region_10m_clean.tif"
+      ],
+      "format": "GeoTIFF uint8, EPSG:4326, 12000x12000 @ ~10 m",
+      "records": 144000000,
+      "date_range": "2021",
+      "coverage": "lon 78-79E, lat 17-18N",
+      "units": "class codes (10,20,30,40,50,60,80); 0 = nodata",
+      "limitations": "2021 vintage; original codes preserved.",
+      "used_by": [
+        "site",
+        "twin",
+        "capacity"
+      ],
+      "label": "Observed Data"
+    },
+    {
+      "id": "cgwb",
+      "name": "CGWB Telangana Ground Water Year Books",
+      "source": "Central Ground Water Board",
+      "files": [
+        "groundwater_reference_reports/original_pdfs/*.pdf"
+      ],
+      "format": "PDF + page-separated text",
+      "records": 327,
+      "date_range": "2022-23, 2023-24, 2024-25",
+      "coverage": "Telangana state / districts",
+      "units": "MCM, BCM, %, m bgl",
+      "limitations": "Tables/maps NOT converted to structured well-level data. Only validated narrative statements are quoted, with page references.",
+      "used_by": [
+        "capacity",
+        "risk"
+      ],
+      "label": "Observed Data"
+    },
+    {
+      "id": "reference",
+      "name": "ENVORA static reference layer",
+      "source": "Built-in planning baselines (data/reference/*.json)",
+      "files": [
+        "reference/data_center_baseline.json",
+        "reference/scenario_presets.json",
+        "reference/cooling_benchmarks.json",
+        "reference/suitability_weights.json",
+        "reference/environmental_risk_profiles.json",
+        "reference/power_demand_scenarios.json",
+        "reference/water_demand_scenarios.json",
+        "reference/carbon_assumptions.json"
+      ],
+      "format": "JSON",
+      "records": 8,
+      "date_range": "2026",
+      "coverage": "Generic planning values",
+      "units": "see each file",
+      "limitations": "Illustrative planning inputs - not measured values or vendor specifications.",
+      "used_by": [
+        "all"
+      ],
+      "label": "Planning Baseline"
+    }
+  ],
+  "derived": {
+    "wb": {
+      "n": 48192,
+      "vertices": 1851685,
+      "area_ha": 458177.1358685784,
+      "bounds": [
+        77.26979032526376,
+        15.836367831727783,
+        81.27905720137693,
+        19.879669753800364
+      ]
+    },
+    "grid": {
+      "waterbodies_in_tile": 6289,
+      "cell_ha": 7.3371219411447965,
+      "elev": [
+        271.2098765432099,
+        709.1234567901234
+      ],
+      "lc_pixels": {
+        "10": 11287860,
+        "20": 8328322,
+        "30": 31303085,
+        "40": 78747516,
+        "50": 10939189,
+        "60": 1698292,
+        "80": 1695736
+      }
+    },
+    "groundwater_evidence_items": 9
+  }
+}

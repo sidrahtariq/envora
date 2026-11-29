@@ -1,0 +1,10 @@
+export const nf = (v: number, d = 0) => v == null || !isFinite(v) ? "—" : v.toLocaleString("en-IN", { maximumFractionDigits: d, minimumFractionDigits: d });
+export const compact = (v: number, d = 1) => { if (v == null || !isFinite(v)) return "—"; const a = Math.abs(v); if (a >= 1e9) return (v / 1e9).toFixed(d) + "B"; if (a >= 1e6) return (v / 1e6).toFixed(d) + "M"; if (a >= 1e4) return (v / 1e3).toFixed(d) + "K"; return nf(v, a < 10 ? 2 : 0); };
+export const pct = (v: number, d = 1) => v == null || !isFinite(v) ? "—" : v.toFixed(d) + "%";
+export const clsOf = (s: number) => s >= 65 ? "High" : s >= 45 ? "Moderate" : "Low";
+export const scoreColor = (s: number) => s >= 65 ? "#20c997" : s >= 45 ? "#f5b942" : "#f06565";
+export const riskColor = (s: number) => s < 33 ? "#20c997" : s < 66 ? "#f5b942" : "#f06565";
+export const riskClass = (s: number) => s < 33 ? "Low" : s < 66 ? "Moderate" : "High";
+export const FACTORS = ["land_cover", "terrain", "climate", "water", "electricity", "carbon"];
+export const FACTOR_LABEL: Record<string, string> = { land_cover: "Land cover", terrain: "Terrain & elevation", climate: "Climate", water: "Water context", electricity: "Electricity context", carbon: "Carbon context" };
+export const FACTOR_COLOR: Record<string, string> = { land_cover: "#18b99a", terrain: "#287bff", climate: "#f5b942", water: "#29c5e8", electricity: "#8b7cf6", carbon: "#f06565" };

@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "label": "Illustrative Scenario",
+    "note": "Planning-risk profiles with user-configurable assumptions. They are NOT observed groundwater measurements."
+  },
+  "groundwater_profiles": [
+    {
+      "id": "low",
+      "name": "Low-pressure profile",
+      "annual_stage_change_pts": 0.2,
+      "description": "Extraction grows slowly; recharge broadly keeps pace."
+    },
+    {
+      "id": "moderate",
+      "name": "Moderate-pressure profile",
+      "annual_stage_change_pts": 0.8,
+      "description": "Demand growth gradually outpaces recharge."
+    },
+    {
+      "id": "high",
+      "name": "High-pressure profile",
+      "annual_stage_change_pts": 1.8,
+      "description": "Rapid urban and industrial demand growth with weak recharge."
+    }
+  ],
+  "groundwater_defaults": {
+    "start_stage_pct": 45.91,
+    "start_basis": "CGWB Year Book 2024-25 p.34 (Telangana state stage of extraction, 45.91%)",
+    "hyderabad_district_stage_pct": 94,
+    "hyderabad_basis": "CGWB Year Book 2023-24 p.34 (Hyderabad district 94%; 2022-23: 95%)",
+    "horizon_years": 15,
+    "share_of_dc_water_from_groundwater_pct": 30,
+    "state_extractable_mcm": 18442.87,
+    "state_extractable_basis": "CGWB Year Book 2024-25 (GWRA 2024): 18,442.87 MCM annual extractable resource"
+  },
+  "stage_classes": {
+    "safe_max": 70,
+    "semi_critical_max": 90,
+    "critical_max": 100
+  },
+  "risk_thresholds": {
+    "low_max": 33,
+    "moderate_max": 66
+  },
+  "climate_thresholds": {
+    "hot_days_per_year": [
+      60,
+      100
+    ],
+    "tmax_trend_c_per_decade": [
+      0.2,
+      0.5
+    ],
+    "precip_change_pct_per_decade": [
+      -5,
+      -15
+    ]
+  },
+  "electricity_thresholds": {
+    "ens_pct": [
+      0.1,
+      0.5
+    ],
+    "dc_share_pct_of_state_requirement": [
+      0.5,
+      2.0
+    ]
+  }
+}

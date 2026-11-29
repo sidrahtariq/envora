@@ -1,0 +1,14 @@
+node_modules/
+frontend/node_modules
+data/derived/
+data/raw/
+__pycache__/
+.env
+.venv/
+.venv*/
+node_modules/
+__pycache__/
+.pytest_cache/
+.env
+data/derived/
+data/raw/

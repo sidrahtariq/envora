@@ -1,0 +1,14 @@
+report_month,period_type,period_label,entity,energy_requirement_mu,energy_supplied_mu,energy_not_supplied_mu,energy_not_supplied_pct,source_pdf,entity_type
+2025-04,monthly,April 2025,All India,148066.0,148013.0,53.0,0.0,Power_Supply_Position_-_Energy_6756.pdf,regional_or_national_total
+2025-07,monthly,July 2025,All India,153925.0,153887.0,38.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-07,cumulative_ytd,"April,2025 to July,2025",All India,599122.0,598927.0,195.0,0.0,Power_Supply_Position_-_Energy_6763.pdf,regional_or_national_total
+2025-10,monthly,October 2025,All India,131114.0,131077.0,37.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2025-10,cumulative_ytd,"April,2025 to October,2025",All India,1025728.0,1025430.0,299.0,0.0,Power_Supply_Position_-_Energy_6769.pdf,regional_or_national_total
+2026-06,monthly,June 2026,All India,165307.0,165125.0,182.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-06,cumulative_ytd,"April,2026 to June,2026",All India,482124.0,481428.0,696.0,0.1,Power_Supply_Position_-_Energy_10804.pdf,regional_or_national_total
+2026-07,monthly,July 2026,All India,168971.0,168779.0,192.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-07,cumulative_ytd,"April,2026 to July,2026",All India,651095.0,650207.0,887.0,0.1,Power_Supply_Position_-_Energy_10806.pdf,regional_or_national_total
+2026-08,monthly,August 2026,All India,167975.0,167773.0,202.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-08,cumulative_ytd,"April,2026 to August,2026",All India,819070.0,817980.0,1090.0,0.1,Power_Supply_Position_-_Energy_11025.pdf,regional_or_national_total
+2026-10,monthly,October 2026,All India,160532.0,160179.0,353.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total
+2026-10,cumulative_ytd,"April,2026 to October,2026",All India,1141821.0,1139974.0,1847.0,0.2,Power_Supply_Position_-_Energy_13018(1).pdf,regional_or_national_total

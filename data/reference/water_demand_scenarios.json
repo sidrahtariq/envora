@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "label": "Planning Baseline",
+    "note": "Reference water-demand conversion values."
+  },
+  "per_capita_litres_per_day": 135,
+  "household_size": 4,
+  "cooling_wue_options_l_per_kwh": {
+    "Air-cooled": 0.1,
+    "Hybrid": 0.75,
+    "Evaporative": 1.4,
+    "Water-cooled": 1.8
+  },
+  "scenarios": [
+    {
+      "id": "low",
+      "name": "Low water-use",
+      "wue_l_per_kwh": 0.3
+    },
+    {
+      "id": "medium",
+      "name": "Reference water-use",
+      "wue_l_per_kwh": 1.2
+    },
+    {
+      "id": "high",
+      "name": "High water-use",
+      "wue_l_per_kwh": 2.0
+    }
+  ],
+  "water_scarcity_levels": {
+    "low": 0.0,
+    "moderate": 0.5,
+    "high": 1.0
+  },
+  "carrying_capacity": {
+    "surface_water_share_assumed_pct": 70,
+    "groundwater_share_assumed_pct": 30
+  }
+}

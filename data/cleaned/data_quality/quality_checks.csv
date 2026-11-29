@@ -1,0 +1,11 @@
+dataset,check,value,notes
+carbon_emissions,rows_retained,2728,Plant/unit rows
+carbon_emissions,exact_duplicate_rows_removed,0,Exact row duplicates
+carbon_emissions,plant_unit_key_duplicates,4,Duplicate composite key checks
+electricity_supply,records_retained,547,Monthly and cumulative records
+electricity_supply,missing_numeric_values,0,No imputation performed
+water_bodies,features_retained,48192,Telangana waterbody features
+water_bodies,invalid_geometries_before,4,Repaired using make_valid
+water_bodies,invalid_geometries_after,0,After repair
+water_bodies,duplicate_feature_ids,0,Unique source feature IDs
+water_bodies,missing_attributes,0,Across non-geometry attributes

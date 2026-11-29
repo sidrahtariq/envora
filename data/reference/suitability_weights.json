@@ -1,0 +1,224 @@
+{
+  "_meta": {
+    "label": "Planning Baseline",
+    "note": "Initial configurable weights - a planning configuration, not a scientifically validated universal model."
+  },
+  "weights": {
+    "land_cover": 0.3,
+    "terrain": 0.15,
+    "climate": 0.2,
+    "water": 0.15,
+    "electricity": 0.1,
+    "carbon": 0.1
+  },
+  "factor_labels": {
+    "land_cover": "Land-cover suitability",
+    "terrain": "Terrain & elevation",
+    "climate": "Climate suitability",
+    "water": "Water-resource context",
+    "electricity": "Electricity context",
+    "carbon": "Carbon context"
+  },
+  "weight_profiles": {
+    "balanced": {
+      "label": "Balanced (default)",
+      "multipliers": {}
+    },
+    "water_priority": {
+      "label": "Water-conservation priority",
+      "multipliers": {
+        "water": 2.2,
+        "climate": 1.2
+      }
+    },
+    "terrain_priority": {
+      "label": "Terrain-first",
+      "multipliers": {
+        "terrain": 2.2,
+        "land_cover": 1.1
+      }
+    },
+    "carbon_priority": {
+      "label": "Carbon-conscious",
+      "multipliers": {
+        "carbon": 2.5,
+        "electricity": 1.4
+      }
+    }
+  },
+  "land_cover_scores": {
+    "10": 25,
+    "20": 85,
+    "30": 92,
+    "40": 65,
+    "50": 55,
+    "60": 95,
+    "80": 0
+  },
+  "land_cover_notes": {
+    "10": "Tree clearing needed",
+    "20": "Low-value vegetation, easy clearance",
+    "30": "Open land",
+    "40": "Agricultural land conversion",
+    "50": "Existing development - brownfield/infill, limited free land",
+    "60": "Open, sparse vegetation",
+    "80": "Permanent water - not buildable"
+  },
+  "slope_curve_deg": [
+    [
+      0,
+      100
+    ],
+    [
+      2,
+      100
+    ],
+    [
+      5,
+      60
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      20,
+      0
+    ]
+  ],
+  "hand_curve_m": [
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      20
+    ],
+    [
+      8,
+      60
+    ],
+    [
+      15,
+      90
+    ],
+    [
+      30,
+      100
+    ]
+  ],
+  "hand_applies_within_m": 3000,
+  "water_proximity_curve_m": [
+    [
+      0,
+      0
+    ],
+    [
+      150,
+      25
+    ],
+    [
+      500,
+      70
+    ],
+    [
+      1500,
+      100
+    ],
+    [
+      4000,
+      80
+    ],
+    [
+      10000,
+      40
+    ],
+    [
+      20000,
+      20
+    ]
+  ],
+  "water_density_ref_ha": 500,
+  "water_blend": {
+    "proximity": 0.6,
+    "density": 0.4
+  },
+  "groundwater_stress_penalty": {
+    "enabled": true,
+    "stage_pct_thresholds": [
+      [
+        100,
+        25
+      ],
+      [
+        90,
+        15
+      ],
+      [
+        70,
+        8
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "applied_stage_pct": 94,
+    "basis": "CGWB Ground Water Year Book 2023-24, PDF page 34: Hyderabad district stage of groundwater extraction 94%"
+  },
+  "climate": {
+    "hot_day_threshold_c": 35,
+    "hot_share_zero_score": 0.5,
+    "wet_bulb_range_c": [
+      12,
+      24
+    ],
+    "free_cooling_mean_temp_c": 20,
+    "lapse_rate_c_per_m": -0.0065,
+    "components": {
+      "hot_days": 0.4,
+      "wet_bulb": 0.3,
+      "free_cooling": 0.2,
+      "solar": 0.1
+    },
+    "solar_range_kwh_m2_day": [
+      4,
+      6.5
+    ]
+  },
+  "electricity": {
+    "ens_pct_zero_score": 1.0,
+    "share_penalty_per_pct": 8.0
+  },
+  "carbon": {
+    "intensity_range_t_per_mwh": [
+      0.2,
+      1.0
+    ]
+  },
+  "feasibility": {
+    "max_window_water_frac": 0.2,
+    "max_slope_mean_deg": 10,
+    "min_separation_km": 5,
+    "buildable_classes": [
+      20,
+      30,
+      40,
+      50,
+      60
+    ]
+  },
+  "score_classes": {
+    "high": 65,
+    "moderate": 45
+  },
+  "confidence": {
+    "land_cover": 0.9,
+    "terrain": 0.9,
+    "climate": 0.5,
+    "water": 0.55,
+    "electricity": 0.4,
+    "carbon": 0.45
+  }
+}
